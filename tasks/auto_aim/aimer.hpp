@@ -1,7 +1,7 @@
 #ifndef AUTO_AIM__AIMER_HPP
 #define AUTO_AIM__AIMER_HPP
 
-#include <Eigen/Dense>
+#include <Eigen/Dense>//线性代数库
 #include <chrono>
 #include <list>
 
