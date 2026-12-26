@@ -9,19 +9,19 @@
 #include "io/command.hpp"
 #include "target.hpp"
 
-namespace auto_aim
+namespace auto_aim//命名冲突，标签，跨文件拼装
 {
 
 struct AimPoint
 {
   bool valid;
-  Eigen::Vector4d xyza;
+  Eigen::Vector4d xyza;//矩阵模板
 };
 
 class Aimer
 {
 public:
-  AimPoint debug_aim_point;
+  AimPoint debug_aim_point;//创造变量访问结构体
   explicit Aimer(const std::string & config_path);
   io::Command aim(
     std::list<Target> targets, std::chrono::steady_clock::time_point timestamp, double bullet_speed,
