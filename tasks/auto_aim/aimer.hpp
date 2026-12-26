@@ -2,8 +2,8 @@
 #define AUTO_AIM__AIMER_HPP
 
 #include <Eigen/Dense>//线性代数库
-#include <chrono>
-#include <list>
+#include <chrono>//时间相关控制
+#include <list>//类似于vector，但可中间删插
 
 #include "io/cboard.hpp"
 #include "io/command.hpp"
