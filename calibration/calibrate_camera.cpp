@@ -38,7 +38,7 @@ void load(
     // 读取图片
     auto img_path = fmt::format("{}/{}.jpg", input_folder, i);
     auto img = cv::imread(img_path);
-    if (img.empty()) break;
+    if (img.empty()) break;//循环内部写break,结束整个程序写return -1
 
     // 设置图片尺寸
     img_size = img.size();
