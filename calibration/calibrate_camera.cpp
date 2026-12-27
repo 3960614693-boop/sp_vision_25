@@ -28,8 +28,8 @@ void load(
   std::vector<std::vector<cv::Point2f>> & img_points)
 {
   // 读取yaml参数
-  auto yaml = YAML::LoadFile(config_path);
-  auto pattern_cols = yaml["pattern_cols"].as<int>();
+  auto yaml = YAML::LoadFile(config_path);//读配置文件入口
+  auto pattern_cols = yaml["pattern_cols"].as<int>();//标准读配置写法
   auto pattern_rows = yaml["pattern_rows"].as<int>();
   auto center_distance_mm = yaml["center_distance_mm"].as<double>();
   cv::Size pattern_size(pattern_cols, pattern_rows);
