@@ -1,15 +1,15 @@
 #include <fmt/core.h>
-#include <yaml-cpp/yaml.h>
+#include <yaml-cpp/yaml.h>//yaml（一种“给人看、也方便程序读”的参数配置文件格式）
 
-#include <fstream>
+#include <fstream>//直接读写磁盘上的文件:ifstream(读文件)，ofstream（写文件），fstream（读写同一个文件）
 #include <opencv2/opencv.hpp>
 
 #include "tools/img_tools.hpp"
 
-const std::string keys =
-  "{help h usage ? |                          | 输出命令行参数说明}"
+const std::string keys =//CommandLineParser命令行解释器
+  "{help h usage ? |                          | 输出命令行参数说明}"//"{参数名及别名 | 默认值 | 帮助说明}"
   "{config-path c  | configs/calibration.yaml | yaml配置文件路径 }"
-  "{@input-folder  | assets/img_with_q        | 输入文件夹路径   }";
+  "{@input-folder  | assets/img_with_q        | 输入文件夹路径   }";//前面带 @ 表示位置参数
 
 std::vector<cv::Point3f> centers_3d(const cv::Size & pattern_size, const float center_distance)
 {
